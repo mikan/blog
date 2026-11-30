@@ -14,8 +14,8 @@ GitHub: [mikan](https://github.com/mikan) / Email: mikan@aomikan.org
 
 ----------
 
-* 2024-present: VPoP @ 日系スタートアップ
-* 2024-present: エンジニア @ 日系スタートアップ
+* 2024-present: フリーランス
+* 2024-2025: エンジニア @ 日系スタートアップ
 * 2022-2023: CTO @ 日系SaaSスタートアップ
   * B2B SaaS プロダクト開発
   * EC プラットフォーム向けアプリ開発
