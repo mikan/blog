@@ -8,6 +8,13 @@ mikan の本棚にある本たち。技術書や自己啓発本に限ります�
 
 上付き文字は読書会課題本を示します (<sup>AOSN</sup> [AOSN読書会](https://aosn.github.io), <sup>JRBOF</sup> [Java読書会BOF](http://javareading.com/bof), <sup>YGOBR</sup> [横浜Go読書会](https://yokohama-go-reading.connpass.com/))。
 
+## 2026
+
+| タイトル | 発売日 | 形式 | 言語 | 進捗 | 推薦度 |
+| ------ | ----- | ---- | --- | --- | ------ |
+| [Kotlinによる関数型プログラミング入門](https://link.amazon/B0bbmyXG1) <sup>JRBOF</sup> | 2026/07/31 | Printed | :jp: | :first_quarter_moon: | |
+| [Javaコードアンチパターン](https://link.amazon/B09MtaacM) <sup>JRBOF</sup> | 2026/02/12 | Printed | :jp: | :full_moon: | :star: |
+
 ## 2023
 
 | タイトル | 発売日 | 形式 | 言語 | 進捗 | 推薦度 |

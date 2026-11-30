@@ -15,6 +15,17 @@ mikan が参加した社外の勉強会・セミナーの記録です。オン�
 | 🎤 | 発表・登壇 |
 | 🍺 | 懇親会参加 |
 
+## 2026
+
+| Date | Subject | Venue | Capacity |
+| ---- | ------- | ----- | -------- |
+| 2026/11/28 | [Java読書会BOF 26.11](http://www.javareading.com/bof/) | てくのかわさき (溝の口) | 10 |
+| 2026/10/24 | [Java読書会BOF 26.10](http://www.javareading.com/bof/) | てくのかわさき (溝の口) | 10 |
+| 2026/05/30 | [Java読書会BOF 26.05](http://www.javareading.com/bof/) | てくのかわさき (溝の口) | 10 |
+| 2026/04/25 | [Java読書会BOF 26.04](http://www.javareading.com/bof/) | 川崎市教育文化会館 (川崎) | 10 |
+| 2026/03/28 | [Java読書会BOF 26.03](http://www.javareading.com/bof/) | 川崎市平和館 (武蔵小杉) | 10 |
+| 2026/02/28 | [Java読書会BOF 26.02](http://www.javareading.com/bof/) | てくのかわさき (溝の口) | 10 |
+
 ## 2023
 
 | Date | Subject | Venue | Capacity |
